@@ -1,0 +1,106 @@
+{
+  "slug": "binghatti-moonlight",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Moonlight",
+  "name_ar": "Binghatti Moonlight",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/binghatti-moonlight-amenities-1.webp",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/binghatti-moonlight-amenities-1.webp"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.21461704154827,
+    "lng": 55.300446032242164
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "Al Jaddaf",
+  "location_ar": "",
+  "district_en": "Al Jaddaf",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q2 2026",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 56,
+  "area_sqm_max": 87,
+  "area_sqft_min": 602,
+  "area_sqft_max": 934,
+  "price_aed_min": 1429999,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "payment plan:",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Fitness Facilities",
+      "ar": ""
+    },
+    {
+      "en": "Landscaped Outdoor Areas",
+      "ar": ""
+    },
+    {
+      "en": "Family-friendly Spaces",
+      "ar": ""
+    }
+  ],
+  "features": [],
+  "description_en": "1, 2 & 3 BR apartments for sale in Binghatti Moonlight, Al Jaddaf. A premium residential project offering modern living in a prime family-friendly location.",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-moonlight-assets/binghatti-moonlight-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-moonlight"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.745Z"
+}

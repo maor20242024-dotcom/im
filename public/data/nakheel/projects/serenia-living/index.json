@@ -1,0 +1,92 @@
+{
+  "slug": "serenia-living",
+  "developer": "Nakheel",
+  "community_slug": "",
+  "name_en": "Serenia Living",
+  "name_ar": "سيرينيا ليفينج",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "",
+  "images_gallery": [],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.124548718588,
+    "lng": 55.112465055707
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "under-construction",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    2,
+    4
+  ],
+  "units_count": null,
+  "area_sqm_min": 56,
+  "area_sqm_max": null,
+  "area_sqft_min": 604,
+  "area_sqft_max": null,
+  "price_aed_min": 7950000,
+  "price_aed_max": 73000000,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Centrally Air-Conditioned",
+      "ar": "نظام تبريد مركزي"
+    },
+    {
+      "en": "Parking Spaces",
+      "ar": "مواقف سيارات"
+    }
+  ],
+  "features": [],
+  "description_en": "Serenia Living offering luxury waterfront living in Palm Jumeirah",
+  "description_ar": "سيرينيا ليفينج في نخلة جميرا",
+  "brochure_url": "",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.nakheel.com"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.981714Z"
+}

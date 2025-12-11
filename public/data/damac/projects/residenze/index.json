@@ -1,0 +1,171 @@
+{
+  "slug": "residenze",
+  "developer": "DAMAC",
+  "community_slug": "",
+  "name_en": "DAMAC Residenze",
+  "name_ar": "داماك ريزيدنزيه",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://images.ctfassets.net/zoq5l15g49wj/5MBvocOWsMkp8rQtswSOG2/487cbe2a42abdfd7d6bd42923c7ee5d8/DAMAC_Residenze-Homepage_Hero_9x16.jpg",
+  "images_gallery": [
+    "https://images.ctfassets.net/zoq5l15g49wj/5MBvocOWsMkp8rQtswSOG2/487cbe2a42abdfd7d6bd42923c7ee5d8/DAMAC_Residenze-Homepage_Hero_9x16.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/3ayL6Sk0lMxYX7VN2XM15C/a96399266b7d152cd642d9ef2c4471d6/DAMAC_Residenze-01.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/1uftgh2fVAhthzSc0Je9xl/dd8618d9e791fbd69f8db5a453bf70d7/DAMAC_Residenze-02.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/5ZN8jSCrE3GjFAJXLFz07e/b348363e54b6e812674edf35b0d2ba5f/DAMAC_Residenze-03.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/5RVKqeooNMB1aZKr2slhBH/56c42fc1e366e99c77245e73aa94ce15/DAMAC_Residenze-04.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/2b20ELbHrGKLcHPNTcCNUh/c70c2d7410aeb5ce77fd07bb6dd28261/DAMAC_Residenze-05.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/1Vq98rAJao26b5fWGnjKTf/261dd39a2a2ba8f9d73fc22a5aa544e3/DAMAC_Residenze-06.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/7AM4v2P781besoIpTs9DA7/633b0cb9a0d1789c8595f204d5723e4f/DAMAC_Residenze-07.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/6aetVYAuRaLF8izvsI99kC/6c1c9ec68db6fe4b0fa8f1e7faded622/DAMAC_Residenze-08.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/6Fymknp8C0ZPqP4Q3s7NeE/e70cce583d191904dfa3f8414948cff3/DAMAC_Residenze-09.jpg",
+    "https://images.ctfassets.net/zoq5l15g49wj/2VNB3yUoU1sUIKCGfHhJYL/c402190fc2002e9b30b10440c838979e/DAMAC_Residenze-10.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.08726,
+    "lng": 55.145625
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "completed",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "2018-04-15",
+  "launch_date": "2013-02-06",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    },
+    {
+      "en": "Penthouse",
+      "ar": "بنتهاوس"
+    }
+  ],
+  "bedrooms": [
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 177,
+  "area_sqm_max": 177,
+  "area_sqft_min": 1906,
+  "area_sqft_max": 1906,
+  "price_aed_min": 4738800,
+  "price_aed_max": 4738800,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح إنفينيتي"
+    },
+    {
+      "en": "Wet Deck",
+      "ar": "منصة مبللة"
+    },
+    {
+      "en": "Shaded Pool Deck",
+      "ar": "منصة مسبح مظللة"
+    },
+    {
+      "en": "Sun Loungers",
+      "ar": "كراسي استلقاء للتشمس"
+    },
+    {
+      "en": "Shaded Kids’ Pool Area & Play Area",
+      "ar": "منطقة مسبح ولعب مظللة للأطفال"
+    },
+    {
+      "en": "Raised Lawn",
+      "ar": "عشب مرتفع"
+    },
+    {
+      "en": "Shaded Communal Areas",
+      "ar": "مناطق مشتركة مظللة"
+    },
+    {
+      "en": "BBQ Pods",
+      "ar": "أكواخ شواء"
+    },
+    {
+      "en": "Ground-Level Boutiques & Cafes",
+      "ar": "بوتيكات ومقاهي على مستوى الأرض"
+    },
+    {
+      "en": "Landscaped Garden",
+      "ar": "حديقة طبيعية"
+    },
+    {
+      "en": "Swimming Pool",
+      "ar": "حوض سباحة"
+    },
+    {
+      "en": "State-of-the-art Gymnasium",
+      "ar": "صالة ألعاب رياضية حديثة"
+    },
+    {
+      "en": "Spa & Sauna",
+      "ar": "سبا وساونا"
+    },
+    {
+      "en": "24/7 Concierge Service",
+      "ar": "خدمة كونسيرج على مدار الساعة"
+    },
+    {
+      "en": "Valet Parking",
+      "ar": "خدمة صف السيارات"
+    },
+    {
+      "en": "High-speed Elevators",
+      "ar": "مصاعد عالية السرعة"
+    },
+    {
+      "en": "Retail Outlets",
+      "ar": "منافذ بيع بالتجزئة"
+    },
+    {
+      "en": "Restaurants & Cafes",
+      "ar": "مطاعم ومقاهي"
+    }
+  ],
+  "features": [],
+  "description_en": "DAMAC Residenze is an exclusive collection of luxury units shining on the upper floors of the 84-story DAMAC Heights project. The units in this project vary between luxurious apartments and penthouses with elegant interior designs and charming views. Light blue colors harmonize with marble floors and creative touches in gentle curves to give residents of these units a calm and unique atmosphere, amidst captivating views of Palm Jumeirah, the sea, and Marina towers. Here, luxury ascends to new horizons in an exceptional location and an unparalleled address.",
+  "description_ar": "داماك ريزيدنزيه هو مجموعة حصرية من الوحدات الفاخرة التي تتألق في الطوابق العلوية من مشروع داماك هايتس، الممتد على ارتفاع 84 طابقاً. تتنوع الوحدات في هذا المشروع بين شقق ومنازل بنتهاوس فاخرة مع تصاميم داخلية أنيقة وإطلالات ساحرة. تتناغم ألوان الأزرق الفاتح مع الأرضيات الرخامية واللمسات الإبداعية في انحناءات لطيفة لتمنح سكان هذه الوحدات أجواء هادئة وفريدة، وذلك وسط مشاهد آسرة لنخلة جميرا والبحر وأبراج مارينا. هنا الرفاهية ترتقي إلى آفاق جديدة في موقع استثنائي وعنوان لا مثيل له.",
+  "brochure_url": "",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.damacproperties.com/ar-ae/projects/damac-residenze/"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.867832Z"
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "creek-vistas-grande",
+  "developer": "Sobha",
+  "community_slug": "",
+  "name_en": "Creek Vistas Grande",
+  "name_ar": "كريك فيستاس جراندي",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "",
+  "images_gallery": [],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.1683,
+    "lng": 55.289
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "under-construction",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "Apartments",
+      "ar": "شقة"
+    },
+    {
+      "en": "Apartments",
+      "ar": "Apartments"
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 69,
+  "area_sqm_max": 152,
+  "area_sqft_min": 745,
+  "area_sqft_max": 1646,
+  "price_aed_min": 2800000,
+  "price_aed_max": 2800000,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح إنفينيتي"
+    },
+    {
+      "en": "Wet Deck",
+      "ar": "منصة مبللة"
+    },
+    {
+      "en": "Shaded Pool Deck",
+      "ar": "منصة مسبح مظللة"
+    },
+    {
+      "en": "Sun Loungers",
+      "ar": "كراسي استلقاء للتشمس"
+    },
+    {
+      "en": "Shaded Kids’ Pool Area & Play Area",
+      "ar": "منطقة مسبح ولعب مظللة للأطفال"
+    },
+    {
+      "en": "Raised Lawn",
+      "ar": "عشب مرتفع"
+    },
+    {
+      "en": "Shaded Communal Areas",
+      "ar": "مناطق مشتركة مظللة"
+    },
+    {
+      "en": "BBQ Pods",
+      "ar": "أكواخ شواء"
+    },
+    {
+      "en": "Ground-Level Boutiques & Cafes",
+      "ar": "بوتيكات ومقاهي على مستوى الأرض"
+    },
+    {
+      "en": "Landscaped Garden",
+      "ar": "حديقة طبيعية"
+    },
+    {
+      "en": "[object Object]",
+      "ar": ""
+    }
+  ],
+  "features": [],
+  "description_en": "Creek Vistas Grande is a perfect gateway to the self-contained world of Sobha Hartland and perfectly encapsulates what the community represents in terms of elegance, design, luxury, convenience, and backdrop of views that encompass Burj Khalifa, Downtown Dubai and Ras Al Khor Wildlife Sanctuary.",
+  "description_ar": "كريك فيستاس جراندي هو بوابة مثالية لعالم سوبها هارتلاند المتكامل، ويجسد تمامًا ما يمثله المجتمع من أناقة وتصميم ورفاهية وراحة، بالإضافة إلى إطلالات تشمل برج خليفة وداون تاون دبي ومحمية رأس الخور للحياة الفطرية.",
+  "brochure_url": "",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://sobharealty.com/apartments-for-sale-in-dubai/creek-vistas-grande/"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:10.048519Z"
+}

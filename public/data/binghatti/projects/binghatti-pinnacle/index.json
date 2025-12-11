@@ -1,0 +1,94 @@
+{
+  "slug": "binghatti-pinnacle",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Pinnacle",
+  "name_ar": "Binghatti Pinnacle",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/binghatti-pinnacle-hero-banner.webp",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/binghatti-pinnacle-hero-banner.webp"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.21258928118754,
+    "lng": 55.292494480281896
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "Al Jaddaf",
+  "location_ar": "",
+  "district_en": "Al Jaddaf",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q4 2025",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 82,
+  "area_sqm_max": 141,
+  "area_sqft_min": 879,
+  "area_sqft_max": 1523,
+  "price_aed_min": 1449999,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "10% deposit on signing the contract, 50% during the construction phase, 40% upon completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Spa",
+      "ar": "سبا"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Pinnacle in Al Jaddaf, Dubai — Premium 1 to 3 BR apartments with modern design, and luxury amenities",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-pinnacle-assets/binghatti-pinnacle-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-pinnacle"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.746Z"
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "binghatti-dawn",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Dawn",
+  "name_ar": "Binghatti Dawn",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/dawn_swimming-pool.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/dawn_swimming-pool.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.082397814561432,
+    "lng": 55.154505408748804
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "JVC",
+  "location_ar": "",
+  "district_en": "JVC",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Ready to move",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2
+  ],
+  "units_count": null,
+  "area_sqm_min": null,
+  "area_sqm_max": null,
+  "area_sqft_min": null,
+  "area_sqft_max": null,
+  "price_aed_min": 749000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment, 50% during construction, 30% on completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Spa",
+      "ar": "سبا"
+    },
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح لا متناهي"
+    }
+  ],
+  "features": [],
+  "description_en": "Dawn by Binghatti is one of those projects that capture the essence of a new day with its sophisticated collection of luxury residences and unique architectural design. The concept behind Dawn by Binghatti is to create a serene residential environment where residents can escape the hustle and bustle of the city while still being connected to Dubai's dynamic lifestyle.",
+  "description_ar": "",
+  "brochure_url": "../assets/upload/Dawn-by-Binghatti-Digital-Brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-dawn"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.741Z"
+}

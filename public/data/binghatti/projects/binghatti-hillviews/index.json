@@ -1,0 +1,102 @@
+{
+  "slug": "binghatti-hillviews",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Hillviews",
+  "name_ar": "Binghatti Hillviews",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/hillviews_artificialbeach.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/hillviews_artificialbeach.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.015775592307705,
+    "lng": 55.15376154468632
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "Dubai Science Park",
+  "location_ar": "",
+  "district_en": "Dubai Science Park",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q4 2026",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2
+  ],
+  "units_count": null,
+  "area_sqm_min": 38,
+  "area_sqm_max": 128,
+  "area_sqft_min": 410,
+  "area_sqft_max": 1382,
+  "price_aed_min": 800000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment, 50% during construction, 30% on project completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Parking",
+      "ar": "مواقف سيارات"
+    },
+    {
+      "en": "Spa",
+      "ar": "سبا"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Hillviews is a 37 floor residential tower in Dubai Science Park, offering panoramic views of the city's dynamic landscape from all of its units. It offers 1,552 thoughtfully designed apartments to meet all different lifestyles and needs. Residents can also enjoy a strategic location, with convenient access to major roads and nearby entertainment areas.",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-hillviews-assets/binghatti-hillviews-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-hillviews"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.744Z"
+}

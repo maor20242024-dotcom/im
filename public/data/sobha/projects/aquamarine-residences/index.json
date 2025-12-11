@@ -1,0 +1,168 @@
+{
+  "slug": "aquamarine-residences",
+  "developer": "Sobha",
+  "name_en": "Aquamarine-Residences",
+  "name_ar": "",
+  "logo": "",
+  "image_hero": "https://bayut-production.s3.eu-central-1.amazonaws.com/image/808182833/original.jpg",
+  "images_gallery": [
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/808182833/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951015/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954753/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954750/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951019/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954752/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951022/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951023/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954757/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954742/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954751/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951016/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951017/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951018/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951020/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951021/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807951024/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954756/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954758/original.jpg",
+    "https://bayut-production.s3.eu-central-1.amazonaws.com/image/807954759/original.jpg"
+  ],
+  "video_url": "",
+  "coordinates": {
+    "lat": 25.024769324449,
+    "lng": 55.359007938377
+  },
+  "location_en": "Celesto Tower",
+  "location_ar": "برج سيليستو",
+  "district_en": "",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "description_en": "",
+  "description_ar": "",
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "property_types": [],
+  "price_aed_min": 890000,
+  "price_aed_max": 3500000,
+  "area_sqft_min": 63,
+  "area_sqft_max": null,
+  "area_sqm_min": 6,
+  "area_sqm_max": null,
+  "launch_date": "",
+  "handover_date": "",
+  "payment_plan": "",
+  "amenities": [
+    {
+      "en": "Electricity Backup",
+      "ar": "نظام كهرباء احتياطي للطوارئ"
+    },
+    {
+      "en": "Waste Disposal",
+      "ar": "مكبّ نفايات"
+    },
+    {
+      "en": "First Aid Medical Center",
+      "ar": "مركز للإسعافات الأولية"
+    },
+    {
+      "en": "Service Elevators",
+      "ar": "خدمات المصاعد"
+    },
+    {
+      "en": "Gym or Health Club",
+      "ar": "صالة رياضية أو نادي صحي"
+    },
+    {
+      "en": "Prayer Room",
+      "ar": "غرفة صلاة"
+    },
+    {
+      "en": "Laundry Room",
+      "ar": "غرفة غسيل"
+    },
+    {
+      "en": "Sauna",
+      "ar": "ساونا"
+    },
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Maintenance Staff",
+      "ar": "خدمات صيانة"
+    },
+    {
+      "en": "Cafeteria or Canteen",
+      "ar": "كافيتيريا"
+    },
+    {
+      "en": "Freehold",
+      "ar": "التملك الحر"
+    },
+    {
+      "en": "Furnished",
+      "ar": "مفروشة"
+    },
+    {
+      "en": "Intercom",
+      "ar": "اتصال داخلي"
+    },
+    {
+      "en": "ATM Facility",
+      "ar": "توفر أجهزة السحب الآلي"
+    },
+    {
+      "en": "Kids Play Area",
+      "ar": "منطقة لعب للأطفال"
+    },
+    {
+      "en": "Lawn or Garden",
+      "ar": "حديقة"
+    },
+    {
+      "en": "Reception/Waiting Room",
+      "ar": "غرفة استقبال /انتظار"
+    },
+    {
+      "en": "Steam Room",
+      "ar": "غرفة بخار"
+    },
+    {
+      "en": "Laundry Facility",
+      "ar": "خدمة غسيل ملابس"
+    }
+  ],
+  "features": [],
+  "nearby_landmarks": [],
+  "transport": [],
+  "map_zoom": null,
+  "map_bounds": null,
+  "tour_3d_url": "",
+  "brochure_url": "",
+  "docs": [],
+  "tags": [],
+  "status": "",
+  "mortgage_available": null,
+  "golden_visa_eligible": null,
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": ""
+}

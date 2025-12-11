@@ -1,0 +1,144 @@
+{
+  "slug": "hartland",
+  "developer": "Sobha",
+  "name_en": "Sobha Hartland",
+  "name_ar": "شوبا هارتلاند",
+  "website": "",
+  "canonical_url": "",
+  "image_hero": "",
+  "images_gallery": [],
+  "video_url": "",
+  "coordinates": {
+    "lat": 25.175921208561,
+    "lng": 55.304189248576
+  },
+  "master_location_en": "Hartland Waves",
+  "master_location_ar": "هارتلاند ويفز",
+  "district_en": "",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "description_en": "Experience an unmatched Dubai lifestyle at Sobha Hartland, a waterfront community featuring luxury apartments & villas. Experience inspired living in an 8 million sq. ft. waterfront community of luxurious apartments, villas, and townhouses in Sobha Hartland, Dubai. Sobha Hartland epitomises a lifestyle of comfort and luxury, standing as one of Dubai's premier communities offering a captivating living experience. This exclusive enclave presents a diverse range of upscale residences, including lavish apartments, high-end villas, and opulent townhouses, all designed to elevate the standard of living. Boasting world-class amenities, Sobha Hartland is a testament to sophisticated living in the heart of Dubai.",
+  "description_ar": "مجتمع ساحلي مساحته 8 ملايين قدم مربع مع شقق وفلل فاخرة.",
+  "amenities": [
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح إنفينيتي"
+    },
+    {
+      "en": "Wet Deck",
+      "ar": "منصة مبللة"
+    },
+    {
+      "en": "Shaded Pool Deck",
+      "ar": "منصة مسبح مظللة"
+    },
+    {
+      "en": "Sun Loungers",
+      "ar": "كراسي استلقاء للتشمس"
+    },
+    {
+      "en": "Shaded Kids’ Pool Area & Play Area",
+      "ar": "منطقة مسبح ولعب مظللة للأطفال"
+    },
+    {
+      "en": "Raised Lawn",
+      "ar": "عشب مرتفع"
+    },
+    {
+      "en": "Shaded Communal Areas",
+      "ar": "مناطق مشتركة مظللة"
+    },
+    {
+      "en": "BBQ Pods",
+      "ar": "أكواخ شواء"
+    },
+    {
+      "en": "Ground-Level Boutiques & Cafes",
+      "ar": "بوتيكات ومقاهي على مستوى الأرض"
+    },
+    {
+      "en": "Landscaped Garden",
+      "ar": "حديقة طبيعية"
+    },
+    {
+      "en": "2 PRIVATE GARDENS",
+      "ar": ""
+    },
+    {
+      "en": "PRIVATE GARAGE",
+      "ar": ""
+    },
+    {
+      "en": "COMMUNITY TRIANGULAR PARK",
+      "ar": ""
+    },
+    {
+      "en": "INTERNATIONAL SCHOOLS",
+      "ar": ""
+    },
+    {
+      "en": "Cycling Track",
+      "ar": ""
+    },
+    {
+      "en": "Sports Arena",
+      "ar": ""
+    }
+  ],
+  "nearby_landmarks": [
+    {
+      "name_en": "SOBHA HARTLAND & 2 INTERNATIONAL SCHOOLS",
+      "name_ar": "",
+      "distance": "3 MINUTES",
+      "category": "Education"
+    },
+    {
+      "name_en": "DUBAI INTERNATIONAL AIRPORT",
+      "name_ar": "",
+      "distance": "15 MINUTES",
+      "category": "Airport"
+    },
+    {
+      "name_en": "THE DUBAI MALL",
+      "name_ar": "",
+      "distance": "14 MINUTES",
+      "category": "Shopping Mall"
+    },
+    {
+      "name_en": "BURJ KHALIFA & DOWNTOWN DUBAI",
+      "name_ar": "",
+      "distance": "15 MINUTES",
+      "category": "Landmark"
+    },
+    {
+      "name_en": "PALM JUMEIRAH",
+      "name_ar": "",
+      "distance": "29 MINUTES",
+      "category": "Landmark"
+    }
+  ],
+  "transport": [],
+  "map_zoom": null,
+  "map_bounds": null,
+  "tour_3d_url": "",
+  "brochure_url": "",
+  "docs": [],
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:10.004380Z"
+}

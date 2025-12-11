@@ -1,0 +1,154 @@
+{
+  "slug": "canal-front-residences",
+  "developer": "Nakheel",
+  "community_slug": "",
+  "name_en": "Canal Front Residences",
+  "name_ar": "قناة فرونت ريزيدنسز",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://nakheel.com/images/nakheelcorporatelibraries/spotlight/cf7-and-cf83.jpg?sfvrsn=4ad7828b_3",
+  "images_gallery": [
+    "https://nakheel.com/images/nakheelcorporatelibraries/spotlight/cf7-and-cf83.jpg?sfvrsn=4ad7828b_3",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-outdoor.jpg?sfvrsn=49ebbfcc_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-main.jpg?sfvrsn=d4d0d0da_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-green.jpg?sfvrsn=e0ea3e0f_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-bridge.jpg?sfvrsn=8fdf7221_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-unit.jpg?sfvrsn=995f2860_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-unitf44e8e07-a9db-4edf-97da-033aa9f052e4.jpg?sfvrsn=f17998be_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-1-and-2-park.jpg?sfvrsn=be06417_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-3-and-4.jpg?sfvrsn=587d9d5_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-3-and-466cbb9e6-d007-4214-8897-c7a77a44e516.jpg?sfvrsn=5d51f915_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-3-and-4d29c7738-b777-4e85-a383-8114c243653d.jpg?sfvrsn=dcd03f2_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/canal-front-residence---building-3-and-4a8e14533-c6ca-4dea-ba46-73134bbb7113.jpg?sfvrsn=2b0595e9_1"
+  ],
+  "video_url": "https://nakheel.com/videos/nakheelcorporatelibraries/projects/canal-front-residences.mp4?sfvrsn=9e68b061_1",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.1870517,
+    "lng": 55.2452192
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "completed",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "apartment",
+      "ar": ""
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 15,
+  "area_sqm_max": null,
+  "area_sqft_min": 164,
+  "area_sqft_max": null,
+  "price_aed_min": 3149990,
+  "price_aed_max": 8800000,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح إنفينيتي"
+    },
+    {
+      "en": "Wet Deck",
+      "ar": "منصة مبللة"
+    },
+    {
+      "en": "Shaded Pool Deck",
+      "ar": "منصة مسبح مظللة"
+    },
+    {
+      "en": "Sun Loungers",
+      "ar": "كراسي استلقاء للتشمس"
+    },
+    {
+      "en": "Shaded Kids’ Pool Area & Play Area",
+      "ar": "منطقة مسبح ولعب مظللة للأطفال"
+    },
+    {
+      "en": "Raised Lawn",
+      "ar": "عشب مرتفع"
+    },
+    {
+      "en": "Shaded Communal Areas",
+      "ar": "مناطق مشتركة مظللة"
+    },
+    {
+      "en": "BBQ Pods",
+      "ar": "أكواخ شواء"
+    },
+    {
+      "en": "Ground-Level Boutiques & Cafes",
+      "ar": "بوتيكات ومقاهي على مستوى الأرض"
+    },
+    {
+      "en": "Landscaped Garden",
+      "ar": "حديقة طبيعية"
+    },
+    {
+      "en": "Cycling Track",
+      "ar": ""
+    },
+    {
+      "en": "Boardwalk",
+      "ar": ""
+    },
+    {
+      "en": "Children's Play Area",
+      "ar": ""
+    },
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    }
+  ],
+  "features": [],
+  "description_en": "Located at Dubai Water Canal, just minutes from the sea, your apartment at Canal Front Residences will be finished to the highest standards. Admire the scenic views from your spacious balcony and experience a host of dining, leisure and recreation facilities within this vibrant neighbourhood.",
+  "description_ar": "استمتع بالمناظر الخلابة وتناول الطعام النابض بالحياة في قناة فرونت ريزيدنسز، منزلك المثالي على قناة دبي المائية مع أفضل المرافق الترفيهية. يقع المشروع على قناة دبي المائية، على بعد دقائق فقط من البحر، وستكون شقتك في قناة فرونت ريزيدنسز بلمسات نهائية عالية الجودة. استمتع بالمناظر الخلابة من شرفتك الفسيحة وجرب مجموعة من مرافق تناول الطعام والترفيه والاستجمام داخل هذا الحي النابض بالحياة.",
+  "brochure_url": "https://nakheel.com/docs/nakheelcorporatelibraries/default-document-library/dubai-canal-front---brochure.pdf?sfvrsn=394d97ff_1",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.nakheel.com/en/latest-handovers/canal-front-residences"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.988279Z"
+}

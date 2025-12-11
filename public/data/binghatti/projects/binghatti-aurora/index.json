@@ -1,0 +1,102 @@
+{
+  "slug": "binghatti-aurora",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Aurora",
+  "name_ar": "Binghatti Aurora",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/aurora_swimming-pool.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/aurora_swimming-pool.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.071568936099666,
+    "lng": 55.16406391691182
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "District 12, Jumeirah Village Circle (JVC)",
+  "location_ar": "",
+  "district_en": "District 12, Jumeirah Village Circle (JVC)",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q2 2025",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2
+  ],
+  "units_count": null,
+  "area_sqm_min": 73,
+  "area_sqm_max": 73,
+  "area_sqft_min": 787,
+  "area_sqft_max": 787,
+  "price_aed_min": 700000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% Down Payment, 50% During Construction, 30% Upon Completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Gym",
+      "ar": "نادي رياضي"
+    },
+    {
+      "en": "Spa",
+      "ar": "سبا"
+    },
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح لا متناهي"
+    }
+  ],
+  "features": [],
+  "description_en": "Nestled within the vibrant community of JVC, Binghatti Aurora presents a collection of 275 meticulously designed residences that offer a new level of luxury living. This boutique 6 floor project offers the perfect retreat from the skyscrapers, creating a more community focused living experience that you will not find anywhere else.",
+  "description_ar": "",
+  "brochure_url": "../assets/upload/Brochure-Aurora-by-Binghatti.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-aurora"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.741Z"
+}

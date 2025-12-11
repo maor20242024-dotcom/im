@@ -1,0 +1,106 @@
+{
+  "slug": "binghatti-ruby",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Ruby",
+  "name_ar": "Binghatti Ruby",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/ruby_swimmingpooldeck.jpg?auto=format,compress&q=65",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/ruby_swimmingpooldeck.jpg?auto=format,compress&q=65"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.044542432934065,
+    "lng": 55.146303764723946
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "JVC",
+  "location_ar": "",
+  "district_en": "JVC",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q1 2026",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2
+  ],
+  "units_count": null,
+  "area_sqm_min": 34,
+  "area_sqm_max": 108,
+  "area_sqft_min": 362,
+  "area_sqft_max": 1161,
+  "price_aed_min": 700000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment, 50% during construction, 30% on completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Parking",
+      "ar": "مواقف سيارات"
+    },
+    {
+      "en": "Spa",
+      "ar": "سبا"
+    },
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح لا متناهي"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Ruby's elegance is inspired by gemstones. This luxury development is designed for modern lifestyles, offering a one-of-a-kind, unique architectural design that is easily recognizable in the JVC area, making it perfect for both investors seeking strong return on investment and families looking for their dream home. Experience Binghatti Ruby, a masterpiece of light and fire in Dubai. A sanctuary of brilliance and calm.",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-ruby-assets/binghatti-ruby-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-ruby"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.746Z"
+}

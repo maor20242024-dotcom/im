@@ -1,0 +1,105 @@
+{
+  "slug": "binghatti-dusk",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Dusk",
+  "name_ar": "Binghatti Dusk",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/dusk_swimming-pool.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/dusk_swimming-pool.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.069873469269186,
+    "lng": 55.155936047283674
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "District 16, JVC",
+  "location_ar": "",
+  "district_en": "District 16, JVC",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Ready to move",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1
+  ],
+  "units_count": null,
+  "area_sqm_min": null,
+  "area_sqm_max": null,
+  "area_sqft_min": null,
+  "area_sqft_max": null,
+  "price_aed_min": 750000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment upon signing the contract, 50% during the construction process, 30% on project completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Parking",
+      "ar": "مواقف سيارات"
+    },
+    {
+      "en": "Spa",
+      "ar": "سبا"
+    },
+    {
+      "en": "Lounge",
+      "ar": ""
+    },
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح لا متناهي"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Dusk's concept is based on the captivating changes of daylight, creating an exclusive community atmosphere that feels more like a boutique residence than a typical apartment building. The project represents a unique investment opportunity for anyone looking for a modern and stylish living space in a prime location",
+  "description_ar": "",
+  "brochure_url": "../assets/upload/Dusk-by-Binghatti-Digital-Brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-dusk"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.741Z"
+}

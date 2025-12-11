@@ -1,0 +1,180 @@
+{
+  "slug": "meydan",
+  "developer": "Nakheel",
+  "community_slug": "",
+  "name_en": "Meydan",
+  "name_ar": "ميدان",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/meydan-real-estate.jpg?sfvrsn=3c8c5ce8_1",
+  "images_gallery": [
+    "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/meydan-real-estate.jpg?sfvrsn=3c8c5ce8_1",
+    "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/meydan-visual-1920x10802.jpg?sfvrsn=883c9db8_3",
+    "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/meydan-real-estated3cd1353-c675-40a1-bff5-b62354abbad4.jpg?sfvrsn=b8f2b240_3"
+  ],
+  "video_url": "https://www.nakheel.com/videos/nakheelcorporatelibraries/default-video-library/meydan-real-estate_comp.mp4?sfvrsn=ec19e9b7_5",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.18957,
+    "lng": 55.245248
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "unknown",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "Apartments",
+      "ar": "شقق"
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "units_count": null,
+  "area_sqm_min": 77,
+  "area_sqm_max": 355,
+  "area_sqft_min": 829,
+  "area_sqft_max": 3829,
+  "price_aed_min": 1377800,
+  "price_aed_max": 3150000,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح إنفينيتي"
+    },
+    {
+      "en": "Wet Deck",
+      "ar": "منصة مبللة"
+    },
+    {
+      "en": "Shaded Pool Deck",
+      "ar": "منصة مسبح مظللة"
+    },
+    {
+      "en": "Sun Loungers",
+      "ar": "كراسي استلقاء للتشمس"
+    },
+    {
+      "en": "Shaded Kids’ Pool Area & Play Area",
+      "ar": "منطقة مسبح ولعب مظللة للأطفال"
+    },
+    {
+      "en": "Raised Lawn",
+      "ar": "عشب مرتفع"
+    },
+    {
+      "en": "Shaded Communal Areas",
+      "ar": "مناطق مشتركة مظللة"
+    },
+    {
+      "en": "BBQ Pods",
+      "ar": "أكواخ شواء"
+    },
+    {
+      "en": "Ground-Level Boutiques & Cafes",
+      "ar": "بوتيكات ومقاهي على مستوى الأرض"
+    },
+    {
+      "en": "Landscaped Garden",
+      "ar": "حديقة طبيعية"
+    },
+    {
+      "en": "Lush Green Parks",
+      "ar": ""
+    },
+    {
+      "en": "Children's Play Area",
+      "ar": ""
+    },
+    {
+      "en": "Community Clubhouses",
+      "ar": ""
+    },
+    {
+      "en": "Picnic Areas",
+      "ar": ""
+    },
+    {
+      "en": "Outdoor Fitness Centre",
+      "ar": ""
+    },
+    {
+      "en": "Sports Courts",
+      "ar": ""
+    },
+    {
+      "en": "Yoga Platform",
+      "ar": ""
+    },
+    {
+      "en": "Retail Outlets and Shopping Areas",
+      "ar": ""
+    },
+    {
+      "en": "Swimming Pools",
+      "ar": ""
+    },
+    {
+      "en": "Mosques",
+      "ar": ""
+    },
+    {
+      "en": "Community Centers",
+      "ar": ""
+    },
+    {
+      "en": "Cycling and Pedestrian Trails",
+      "ar": ""
+    }
+  ],
+  "features": [],
+  "description_en": "Conceived by His Highness Sheikh Mohammed Bin Rashid Al Maktoum, UAE Vice President, Prime Minister, and Ruler of Dubai, Meydan has evolved beyond a world-class horseracing venue into an integrated city in the heart of Dubai.Meydan offers an exceptional residential experience, featuring a diverse range of villas, townhouses and apartments designed with elegance and comfort in mind. These homes are nestled among lush green parks, retail outlets and amenities, creating a harmonious environment for residents and visitors alike.",
+  "description_ar": "تقع شقق كانال فرونت ريزيدنسز على قناة دبي المائية، على بعد دقائق فقط من البحر، وسيتم تشطيبها بأعلى المعايير.",
+  "brochure_url": "",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.nakheel.com/en/developments/nakheel-collections/meydan"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.986426Z"
+}

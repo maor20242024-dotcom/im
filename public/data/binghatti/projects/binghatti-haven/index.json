@@ -1,0 +1,111 @@
+{
+  "slug": "binghatti-haven",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Haven",
+  "name_ar": "Binghatti Haven",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/haven_outdoor-sitting-area.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/haven_outdoor-sitting-area.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.05137774554234,
+    "lng": 55.15722454203021
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "Dubai Sports City",
+  "location_ar": "",
+  "district_en": "Dubai Sports City",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q1 2026",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 36,
+  "area_sqm_max": 144,
+  "area_sqft_min": 384,
+  "area_sqft_max": 1550,
+  "price_aed_min": 715000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment, 50% during construction, 30% on completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Gymnasium",
+      "ar": "نادي رياضي"
+    },
+    {
+      "en": "Kids Play Area",
+      "ar": "منطقة ألعاب أطفال"
+    },
+    {
+      "en": "Landscaped Gardens",
+      "ar": "حدائق طبيعية"
+    },
+    {
+      "en": "Barbecue Area",
+      "ar": "منطقة شواء"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Haven is a masterpiece located in Dubai Sports City, providing the perfect harmony between ambitious living and serene tranquility while still being a part of a dynamic district. If you're seeking a distinguished project that combines luxury, sports lifestyle, and investment potential, Binghatti Haven presents an unmissable opportunity for both families and investors.",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-haven-assets/binghatti-haven-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-haven"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.743Z"
+}

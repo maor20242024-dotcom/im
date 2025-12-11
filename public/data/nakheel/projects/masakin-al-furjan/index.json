@@ -1,0 +1,200 @@
+{
+  "slug": "masakin-al-furjan",
+  "developer": "Nakheel",
+  "community_slug": "",
+  "name_en": "Masakin Al Furjan",
+  "name_ar": "مساكن الفرجان",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/masakin-al-furjan-1240x480b.jpg?sfvrsn=ef94a18f_3",
+  "images_gallery": [
+    "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/masakin-al-furjan-1240x480b.jpg?sfvrsn=ef94a18f_3",
+    "https://www.nakheel.com/images/nakheelcorporatelibraries/developments/masakin-al-furjan-1240x480a.jpg?sfvrsn=bd015b50_3"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.030264421662057,
+    "lng": 55.14891664232886
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "completed",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "Villa",
+      "ar": "فيلا"
+    },
+    {
+      "en": "Townhouse",
+      "ar": "تاون هاوس"
+    },
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    },
+    {
+      "en": "Plot",
+      "ar": ""
+    },
+    {
+      "en": "Not Disclosed",
+      "ar": ""
+    },
+    {
+      "en": "Other",
+      "ar": ""
+    },
+    {
+      "en": "Business Center",
+      "ar": ""
+    },
+    {
+      "en": "Holiday Home",
+      "ar": ""
+    },
+    {
+      "en": "Kiosk",
+      "ar": ""
+    },
+    {
+      "en": "Office",
+      "ar": ""
+    },
+    {
+      "en": "Outdoor Area",
+      "ar": ""
+    },
+    {
+      "en": "Retail",
+      "ar": ""
+    },
+    {
+      "en": "School",
+      "ar": ""
+    },
+    {
+      "en": "Warehouse",
+      "ar": ""
+    },
+    {
+      "en": "Pent House",
+      "ar": ""
+    }
+  ],
+  "bedrooms": [
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 18,
+  "area_sqm_max": null,
+  "area_sqft_min": 188,
+  "area_sqft_max": null,
+  "price_aed_min": 1550000,
+  "price_aed_max": 2800000,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Infinity Pool",
+      "ar": "مسبح إنفينيتي"
+    },
+    {
+      "en": "Wet Deck",
+      "ar": "منصة مبللة"
+    },
+    {
+      "en": "Shaded Pool Deck",
+      "ar": "منصة مسبح مظللة"
+    },
+    {
+      "en": "Sun Loungers",
+      "ar": "كراسي استلقاء للتشمس"
+    },
+    {
+      "en": "Shaded Kids’ Pool Area & Play Area",
+      "ar": "منطقة مسبح ولعب مظللة للأطفال"
+    },
+    {
+      "en": "Raised Lawn",
+      "ar": "عشب مرتفع"
+    },
+    {
+      "en": "Shaded Communal Areas",
+      "ar": "مناطق مشتركة مظللة"
+    },
+    {
+      "en": "BBQ Pods",
+      "ar": "أكواخ شواء"
+    },
+    {
+      "en": "Ground-Level Boutiques & Cafes",
+      "ar": "بوتيكات ومقاهي على مستوى الأرض"
+    },
+    {
+      "en": "Landscaped Garden",
+      "ar": "حديقة طبيعية"
+    },
+    {
+      "en": "Parks",
+      "ar": ""
+    },
+    {
+      "en": "Community Pavilion",
+      "ar": ""
+    },
+    {
+      "en": "Supermarket",
+      "ar": "سوبر ماركت"
+    },
+    {
+      "en": "Kids Play Area",
+      "ar": "منطقة ألعاب أطفال"
+    }
+  ],
+  "features": [],
+  "description_en": "One of Dubai’s most popular residential districts, Al Furjan features four bedroom villas and three bedroom townhouses designed to satisfy every practical need with all modern comforts. Inspired urban planning distinguishes this residential district with distinctive and functional features designed for a comfortable lifestyle. This vibrant community has been developed to make even simple everyday pleasures truly memorable and encourage a more social way of life. It has community centres, the Al Furjan Pavilions, featuring a range of facilities, including a swimming pool, sports courts, restaurants, cafés and retail stores.",
+  "description_ar": "اكتشف مساكن الفرجان من نخيل - استمتع بحياة مجتمعية مبهجة في أحد أسعد مجتمعات دبي مع المساحات الخضراء والمرافق. في عام 2022، حصلت مساكن الفرجان على جائزة 'أسعد مجتمع سكني لهذا العام' في دبي. تتكون من سبعة مبانٍ منخفضة الارتفاع و 335 منزلًا. تتخلل المساحات الخضراء الوفيرة المجتمع، مما يوفر للمقيمين ملاذات هادئة للاسترخاء والتواصل مع الطبيعة.",
+  "brochure_url": "",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.nakheel.com/en/developments/nakheel-projects/masakin-al-furjan",
+    "https://www.nakheel.com/en/developments/nakheel-projects/alfurjan"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.993724Z"
+}

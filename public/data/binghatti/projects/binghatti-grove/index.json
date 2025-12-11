@@ -1,0 +1,98 @@
+{
+  "slug": "binghatti-grove",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Grove",
+  "name_ar": "Binghatti Grove",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/grove_swimming-pool.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/grove_swimming-pool.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.04201991064241,
+    "lng": 55.1393206959172
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "JVC",
+  "location_ar": "",
+  "district_en": "JVC",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q1 2026",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 85,
+  "area_sqm_max": 85,
+  "area_sqft_min": 915,
+  "area_sqft_max": 915,
+  "price_aed_min": 1200000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment, 50% during construction, 30% on completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Gymnasium",
+      "ar": "نادي رياضي"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Grove is an oasis of tranquility rooted in JVC's heart, offering contemporary living through seamless integration of natural beauty and modern design. This exclusive residential haven offers thoughtfully crafted homes that promote both comfort and style, creating a perfect retreat from city life while maintaining urban convenience.",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-grove-assets/binghatti-grove-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-grove"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.743Z"
+}

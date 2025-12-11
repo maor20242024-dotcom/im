@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+build
+.DS_Store
+*.log
+report/
+archive/
+public/developers/
+
+# Security
+.env
+.env.local
+.env.*
+!.env.example

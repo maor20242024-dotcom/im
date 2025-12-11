@@ -1,0 +1,99 @@
+{
+  "slug": "binghatti-ghost",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Ghost",
+  "name_ar": "Binghatti Ghost",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/ghost_swimming_pool.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/ghost_swimming_pool.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.19253202583371,
+    "lng": 55.25104570768039
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "Al Jaddaf",
+  "location_ar": "",
+  "district_en": "Al Jaddaf",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Q1 2026",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 41,
+  "area_sqm_max": 149,
+  "area_sqft_min": 436,
+  "area_sqft_max": 1603,
+  "price_aed_min": 830000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% Down payment, 50% During Construction, 30% On Completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Gymnasium",
+      "ar": "نادي رياضي"
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Ghost rises as an iconic tower in the heart of Al Jaddaf, where a glass façade meets timeless luxury. This exclusive development blends innovation with sophistication to create a unique living experience for its residents, easily recognizable by its striking architectural design and premium location.",
+  "description_ar": "",
+  "brochure_url": "https://binghatti-public.s3.me-central-1.amazonaws.com/project-assets/binghatti-ghost-assets/binghatti-ghost-brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-ghost"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.742Z"
+}

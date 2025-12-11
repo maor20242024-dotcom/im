@@ -1,0 +1,116 @@
+{
+  "slug": "atlantis-the-royal-residences",
+  "developer": "Nakheel",
+  "community_slug": "",
+  "name_en": "Atlantis The Royal Residences",
+  "name_ar": "أتلانتس ذا رويال للمساكن",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "",
+  "images_gallery": [],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.138047801316,
+    "lng": 55.12742573736
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "completed",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    2,
+    4
+  ],
+  "units_count": null,
+  "area_sqm_min": 47,
+  "area_sqm_max": null,
+  "area_sqft_min": 505,
+  "area_sqft_max": null,
+  "price_aed_min": 21500000,
+  "price_aed_max": 85000000,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Gym or Health Club",
+      "ar": "صالة رياضية أو نادي صحي"
+    },
+    {
+      "en": "Security Staff",
+      "ar": "أمن و حماية"
+    },
+    {
+      "en": "Maids Room",
+      "ar": "غرفة خدم"
+    },
+    {
+      "en": "Study Room",
+      "ar": "غرفة دراسة"
+    },
+    {
+      "en": "Balcony or Terrace",
+      "ar": "شرفة أو تراس"
+    },
+    {
+      "en": "Barbeque Area",
+      "ar": "مكان مخصص للشواء"
+    },
+    {
+      "en": "Nearby Shopping Malls",
+      "ar": "مراكز تسوق قريبة"
+    },
+    {
+      "en": "Parking Spaces",
+      "ar": "مواقف سيارات"
+    }
+  ],
+  "features": [],
+  "description_en": "Atlantis The Royal Residences offering ultra-luxury living in Palm Jumeirah",
+  "description_ar": "أتلانتس ذا رويال للمساكن في نخلة جميرا",
+  "brochure_url": "",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.nakheel.com"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.992532Z"
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "binghatti-phoenix",
+  "developer": "Binghatti",
+  "community_slug": "",
+  "name_en": "Binghatti Phoenix",
+  "name_ar": "Binghatti Phoenix",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://binghattiweb.imgix.net/phoenix_swimming-pool.jpg",
+  "images_gallery": [
+    "https://binghattiweb.imgix.net/phoenix_swimming-pool.jpg"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.05296631535667,
+    "lng": 55.13497165457906
+  },
+  "address_en": "",
+  "address_ar": "",
+  "location_en": "District 13, Jumeirah Village Circle",
+  "location_ar": "",
+  "district_en": "District 13, Jumeirah Village Circle",
+  "district_ar": "",
+  "city_en": "Dubai",
+  "city_ar": "دبي",
+  "country_en": "United Arab Emirates",
+  "country_ar": "الإمارات العربية المتحدة",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "Ready to move",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    0,
+    1,
+    2
+  ],
+  "units_count": null,
+  "area_sqm_min": 75,
+  "area_sqm_max": 75,
+  "area_sqft_min": 806,
+  "area_sqft_max": 806,
+  "price_aed_min": 700000,
+  "price_aed_max": null,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": "20% down payment, 50% during construction, 30% upon completion",
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Swimming Pool",
+      "ar": "مسبح"
+    },
+    {
+      "en": "Gymnasium",
+      "ar": "نادي رياضي"
+    },
+    {
+      "en": "Retail Shops",
+      "ar": ""
+    },
+    {
+      "en": "Parking",
+      "ar": "مواقف سيارات"
+    },
+    {
+      "en": "Rooftop",
+      "ar": ""
+    }
+  ],
+  "features": [],
+  "description_en": "Binghatti Phoenix stands as a testament to architectural ingenuity in the heart of JVC. The project features fluid exterior lines that capture the essence of life's natural rhythm, creating a poetic tribute to modern living. The building includes 434 meticulously crafted residential units that vary between studios, 1 bedroom and 2 bedroom apartments to meet different lifestyles and preferences.",
+  "description_ar": "",
+  "brochure_url": "../assets/upload/Binghatti-Phoenix-Digital-Brochure-Brochure.pdf",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "nearby_landmarks": [],
+  "transport": [],
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "golden_visa_eligible": false,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": "+971567022702",
+    "email": "office@imperiumgate.com",
+    "whatsapp": "https://wa.me/971567022702"
+  },
+  "source_urls": [
+    "https://www.binghatti.com/en/projects/binghatti-phoenix"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T18:54:15.745Z"
+}

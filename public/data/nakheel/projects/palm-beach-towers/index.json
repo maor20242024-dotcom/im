@@ -1,0 +1,115 @@
+{
+  "slug": "palm-beach-towers",
+  "developer": "Nakheel",
+  "community_slug": "",
+  "name_en": "Palm Beach Towers",
+  "name_ar": "أبراج بالم بيتش",
+  "website": "",
+  "canonical_url": "",
+  "logo": "",
+  "image_hero": "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/palm-beach-towers_banner.jpg?sfvrsn=5fae2987_1",
+  "images_gallery": [
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/palm-beach-towers_banner.jpg?sfvrsn=5fae2987_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/gallery-1-palm-beach-towers.jpg?sfvrsn=3299eb91_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/gallery-2-palm-beach-towers.jpg?sfvrsn=1d9aa465_1",
+    "https://nakheel.com/images/nakheelcorporatelibraries/construction-updates/gallery-3-palm-beach-tower.jpg?sfvrsn=fb915938_1"
+  ],
+  "video_url": "",
+  "tour_3d_url": "",
+  "coordinates": {
+    "lat": 25.11301848650939,
+    "lng": 55.13827556710548
+  },
+  "address_en": "",
+  "address_ar": "",
+  "status": "completed",
+  "status_label_en": "",
+  "status_label_ar": "",
+  "handover_date": "",
+  "launch_date": "",
+  "property_types": [
+    {
+      "en": "Apartment",
+      "ar": "شقة"
+    }
+  ],
+  "bedrooms": [
+    1,
+    2,
+    3
+  ],
+  "units_count": null,
+  "area_sqm_min": 24,
+  "area_sqm_max": null,
+  "area_sqft_min": 255,
+  "area_sqft_max": null,
+  "price_aed_min": 3800000,
+  "price_aed_max": 8999999,
+  "price_note_en": "",
+  "price_note_ar": "",
+  "payment_plan": {
+    "on_booking_percent": null,
+    "during_construction_percent": null,
+    "on_handover_percent": null,
+    "post_handover_years": null,
+    "installments": []
+  },
+  "service_charge_aed_sqft": null,
+  "amenities": [
+    {
+      "en": "Infinity Swimming Pool",
+      "ar": "مسبح لا متناهي"
+    },
+    {
+      "en": "Private Beach Access",
+      "ar": ""
+    },
+    {
+      "en": "Children's Play Area",
+      "ar": ""
+    },
+    {
+      "en": "Outdoor Yoga Area",
+      "ar": ""
+    },
+    {
+      "en": "Sky Lounge",
+      "ar": ""
+    },
+    {
+      "en": "Fully Equipped Multipurpose Gymnasium",
+      "ar": ""
+    }
+  ],
+  "features": [],
+  "description_en": "Discover exceptional living at Palm Beach Towers on Palm Jumeirah. Embrace a vibrant lifestyle with unrivaled location and inspiring amenities. Palm Beach Towers is an amalgam of style and luxury that inspires a fresh perspective, where each day is a life immersed in the best the city has to offer. Located at the gateway of Palm Jumeirah, it features fully furnished residences with stunning views and state of the art amenities, to complement ultra modern contemporary living.",
+  "description_ar": "أبراج بالم بيتش على نخلة جميرا",
+  "brochure_url": "https://nakheel.com/docs/nakheelcorporatelibraries/default-document-library/palm-beach-towers.pdf?sfvrsn=69fb0a86_1",
+  "floorplans": [],
+  "masterplan_url": "",
+  "price_list_url": "",
+  "spec_sheet_url": "",
+  "rera_permit_no": "",
+  "rera_project_no": "",
+  "construction_updates": [],
+  "mortgage_available": null,
+  "developer_rating": null,
+  "tags": [],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "whatsapp": null
+  },
+  "source_urls": [
+    "https://www.nakheel.com/en/developments/nakheel-projects/palm-beach-towers",
+    "https://www.nakheel.com/en/construction-progress/palm-beach-towers"
+  ],
+  "seo": {
+    "title_en": "",
+    "title_ar": "",
+    "meta_description_en": "",
+    "meta_description_ar": ""
+  },
+  "created_at": "",
+  "updated_at": "2025-11-30T19:55:09.999112Z"
+}
